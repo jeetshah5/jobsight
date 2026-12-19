@@ -1,70 +1,50 @@
 job_id,job_title,employer_name,employer_logo,employer_website,job_publisher,job_employment_type,job_employment_types,job_apply_link,job_apply_is_direct,apply_options,job_description,job_is_remote,job_posted_at,job_posted_at_timestamp,job_posted_at_datetime_utc,job_location,job_city,job_state,job_country,job_latitude,job_longitude,job_benefits,job_benefits_strings,job_google_link,job_salary,job_salary_string,job_min_salary,job_max_salary,job_salary_period,job_highlights,job_onet_soc,job_onet_job_zone,employer_reviews,job_uid
-UV9hWmtwcGU0clZYR09ZbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUpTVTFSWVlWZEJiR0V4YTE5NWFrbENWV1pJT1VkT1YzZE5iM1JOVW1rMWJuUk5OWG8xZEVzMlRqVXpjMkYyVUVkWE5tUmxabEZKVnpWQ00yRXdYMGw1Y1dkV05FOUtUbXBvUjNVdGNFSnBMVXA1Tkd4WlJYUTBWV1JuWjBOUFFteENaRFJ2WkVOMk9XcHNjMXBFZVRWaldqVklSRFZNZVMxelIyMVVUVGxLYXpKNU5qZ1NGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkSGJtbzFOVzUyWm10RWFrMHlhMnRsV1RkT1VtSndWWE5xUzI5QjozNWY0MDYzMQ,"Data Scientist/Engineer - Integration (Hybrid)
-Washington, District of Columbia, United States","Geospatial Consulting Group International, LLC (geocgi)",https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd1HxVBky43uAhQk6EuPpj18up7_uxRPO8jWVj&s=0,,LinkedIn,Full-time,['FULLTIME'],https://www.linkedin.com/jobs/view/data-scientist-engineer-integration-hybrid-%0Awashington-district-of-columbia-united-states-at-geospatial-consulting-group-international-llc-geocgi-4497053760,False,"[{'apply_link': 'https://www.linkedin.com/jobs/view/data-scientist-engineer-integration-hybrid-%0Awashington-district-of-columbia-united-states-at-geospatial-consulting-group-international-llc-geocgi-4497053760', 'is_direct': False, 'publisher': 'LinkedIn'}]","Contract: Department of State
+b2tfSnVOSUZNTVdXMFhMUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXRRVEVGTFdEY3lXbFpXU0dKeVUwWlpiRmc1U0hnMU5HUkNhekpNUXpOVlRGVktXRVZzUzNobmJ6QlpNbWh2TUhsNGNreERTMU0yWTNjNVdFTXlkVkkwWlhWa1NsWldaRjlrYVZSSFIwTktRMmwzZVRodVF6QnJjR2hKWlhKSk4yRTJaVk4zWDBWUWVsSk9SMU4yVW5GMGFWOVBkUzFEYkdKTmEyOW5VWFJWVTBJeFYyWVNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkSE0ybEJRbkptTUU1Q1JXRlJURmRuUWpOSFIxbENYMnhZZW5GMzpkMjU4Y2IwZQ,"Data Scientist, Product Analytics",Meta,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0,,Indeed,Full-time,['FULLTIME'],https://www.indeed.com/viewjob?jk=3ea4c50d4373f8bf,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=3ea4c50d4373f8bf', 'is_direct': False, 'publisher': 'Indeed'}]","As a Data Scientist at Meta, you will shape the future of people-facing and business-facing products we build across our entire family of applications (Facebook, Instagram, Messenger, WhatsApp, Oculus). By applying your technical skills, analytical mindset, and product intuition to one of the richest data sets in the world, you will help define the experiences we build for billions of people and hundreds of millions of businesses around the world. You will collaborate on a wide array of product and business problems with a wide-range of cross-functional partners across Product, Engineering, Research, Data Engineering, Marketing, Sales, Finance and others. You will use data and analysis to identify and solve product development's biggest challenges. You will influence product strategy and investment decisions with data, be focused on impact, and collaborate with other teams. By joining Meta, you will become part of a world-class analytics community dedicated to skill development and career growth in analytics and beyond.Product leadership: You will use data to shape product development, quantify new opportunities, identify upcoming challenges, and ensure the products we build bring value to people, businesses, and Meta. You will help your partner teams prioritize what to build, set goals, and understand their product's ecosystem.Analytics: You will guide teams using data and insights. You will focus on developing hypotheses and employ a varied toolkit of rigorous analytical approaches, different methodologies, frameworks, and technical approaches to test them.Communication and influence: You won't simply present data, but tell data-driven stories. You will convince and influence your partners using clear insights and recommendations. You will build credibility through structure and clarity, and be a trusted strategic partner.
 
-Work Location: Hybrid - Washington D.C. Metro
+Data Scientist, Product Analytics Responsibilities:
 
-Reporting Hours: Monday-Friday, Eastern Business Hours (in office one day a week)
+• Work with large and complex data sets to solve a wide array of challenging problems using different analytical and statistical approaches
 
-Clearance: Active DoD Secret Security Clearance
+• Apply technical expertise with quantitative analysis, experimentation, data mining, and the presentation of data to develop strategies for our products that serve billions of people and hundreds of millions of businesses
 
-Travel: Not required
+• Identify and measure success of product efforts through goal setting, forecasting, and monitoring of key product metrics to understand trends
 
-Geocgi is seeking a Data Scientist/Engineer to support our client, the United States Department of State Bureau of Diplomatic Security. The successful candidate will design, build, and maintain data pipelines and system integrations that bring together data from databases, APIs, files, and enterprise applications. They will prepare and publish reliable datasets for analytics, machine learning, reporting, and GIS, and apply data science techniques to support mission requirements. This position is a hybrid opportunity, primarily home-based but with weekly in-person requirements at United States Department of State facilities in Rosslyn, Virginia.
+• Define, understand, and test opportunities and levers to improve the product, and drive roadmaps through your insights and recommendations
 
-Key Responsibilities
+• Partner with Product, Engineering, and cross-functional teams to inform, influence, support, and execute product strategy and investment decisions
 
-• Design, develop, and deploy machine learning and data science workflows, including supervised and unsupervised models, to extract insights from structured and unstructured data.
-• Design, build, and maintain data pipelines that ingest, transform, and publish structured and unstructured data from files, databases, APIs, and enterprise systems for use in analytics, machine learning, reporting, and GIS.
-• Develop and maintain integrations across enterprise applications, databases, APIs, and GIS platforms.
-• Apply natural language processing (NLP) and computer vision techniques for tasks such as entity recognition, entity de-duplication, keyword extraction, document classification, and similarity analysis.
-• Leverage cloud-native AI and analytics services, with emphasis on Microsoft Azure, including Azure AI services and Azure Foundry, or equivalent platforms.
-• Develop reusable data models and transformations to standardize formats and identifiers, reconcile records across systems, and support large-scale data processing and feature engineering.
-• Implement automated data quality checks, monitor pipeline and integration health, and troubleshoot data discrepancies, failed jobs, and interface issues.
-• Perform big data processing and analytics, including data ingestion, transformation, feature engineering, and model evaluation at scale.
-• Develop data visualizations and analytical products using tools such as Esri ArcGIS, Power BI, Tableau, or equivalent platforms to communicate findings to technical and non-technical audiences.
-• Write clean, maintainable, and well-documented code in Python, R, SQL, or related languages, using modern development practices.
-• Collaborate with GIS analysts, system owners, and mission stakeholders to define data requirements and integrate data products and analytics into operational workflows. Produce technical documentation, analytical reports, and briefings, and present findings to stakeholders.
-• Produce clear technical documentation, analytical reports, and briefings; present findings effectively to stakeholders with varying technical backgrounds.
+Minimum Qualifications:
 
-Benefits
+• Bachelor's degree in Computer Science, Computer Engineering, relevant technical field, or equivalent practical experience
 
-As an employee of geocgi, the Data Scientist/Engineer will have access to a generous benefits package, in addition to a corporate culture and community of GIS geeks. Our benefits include but are not limited to:
+• A minimum of 6 years of work experience in analytics (minimum of 4 years with a Ph.D.)
 
-• Competitive salaries, commensurate with experience and leading Federal Contractors in the geospatial industry.
-• Opportunities for upward mobility in a dynamic fast paced environment within a small company.
-• Merit-based spot and end of year bonuses.
-• Safe Harbor 401(k) plan with immediate vesting.
-• Flexible work hours and PTO.
-• Enjoy 100% company-paid medical, dental, and vision premiums for individual employees. Coverage extensions for partners, spouses, and child dependents and a buy-up medical plan are available for purchase through the company plan.
-• Company paid training, certifications, and professional growth and development.
+• Bachelor's degree in Mathematics, Statistics, a relevant technical field, or equivalent practical experience
 
-The Following Are Requirements Of The Data Scientist/Engineer
+• Experience with data querying languages (e.g. SQL), scripting languages (e.g. Python), and/or statistical/mathematical software (e.g. R)
 
-• U.S. Citizen.
-• Must possess an Active DoD Secret Security Clearance.
-• 6 years of experience with a Bachelor’s degree in Geography, GIS, Computer Science, Engineering, or related field; or 3 years of experience with a Master’s degree; or 2 years of experience with a PhD.
-• Professional experience building and maintaining ETL pipelines and integrating data from multiple sources, including databases, APIs, and file-based feeds.
-• Demonstrated professional experience with machine learning and data science techniques, including model development, evaluation, and deployment.
-• Proven experience with big data processing and analytics.
-• Experience with graph databases and graph analytics for relationship modeling and entity resolution.
-• Strong Python and SQL skills, with experience in relational data modeling, schema mapping, and processing large datasets.
-• Experience implementing data validation and troubleshooting pipeline failures, source data issues, and integration errors.
-• Proficiency with data science and analytics environments and tools such as Jupyter Lab, VS Code, GitLab, and related platforms.
-• Excellent written and verbal communication skills, with the ability to present complex technical concepts clearly to non-technical audiences.
-• Demonstrated attention to detail, analytical rigor, and accuracy.
+Preferred Qualifications:
 
-The Following Are Preferred Of The Data Scientist/Engineer
+• Master's or Ph.D. Degree in a quantitative field
 
-• Experience working with ArcGIS, spatial data formats, or geospatial services and integrating them into data pipelines or analytical workflows.
-• Experience with Azure AI services or equivalent cloud-native AI platforms.
-• Experience integrating data or analytics into enterprise systems in secure or classified environments.
-• Experience with ArcGIS, Power BI, Tableau, or similar visualization platforms beyond basic reporting.
+• Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)
 
-The annual base salary range for this position is anticipated to be $110,000 - $135,000 USD. The listed salary range represents our good faith estimate for this position. Please note that the salary information is a general guideline only. Geocgi considers factors such as (but not limited to) scope and responsibilities of the position, candidate’s education & work experience, training & certifications, and key skills as well as market and business considerations at the time of the offer.
+• Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation, quality and accuracy reviews)
 
-Geocgi provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws.",False,17 days ago,1796083200.0,2026-12-01T00:00:00.000Z,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DQ_aZkppe4rVXGOYnAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,Q_aZkppe4rVXGOYnAAAAAA==
-VlZZODNJdmdrakpMWS1Hd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVjlHZEhKbGVYRkpjMUEzYzB0dmJtSnlTbTVFTVRaWWNsODBiMW80YkUxRVRUaHRlblJyYkdaTlpuTkJTRnBqUms0NWNHOUJaRk5FY0RsMWNEQmhhVVZRVFc5VGJGTnRjelF5TVZwb1Z6SndZakJGYTBaU1lrZElXbVU1ZEhaTUxYRTFUbk52ZDBrek1uUjNWbWM0WlhGTlZsOVRNRUV3VW1GRFNsSkhjQzFGTkd0cldHWVNGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkSVJuVTRNa1pFVFZGM1YyRmhMVEF5ZEhaNVdVMXhiamgyTW1kMzo2ODQwMWRkYQ,Data Scientist Project Analytics and Insights Engineer III - ... Jobs,Deloitte,"https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://clearancejobs.com&size=128",,Security Clearance Jobs,Full-time,['FULLTIME'],https://www.clearancejobs.com/jobs/9383805/data-scientist-project-analytics-and-insights-engineer-iii?source=job_search,False,"[{'apply_link': 'https://www.clearancejobs.com/jobs/9383805/data-scientist-project-analytics-and-insights-engineer-iii?source=job_search', 'is_direct': False, 'publisher': 'Security Clearance Jobs'}]","Our Deloitte Human Capital team helps organizations create value through people performance. We help clients reimagine work, the workforce, and the workplace across the enterprise, and transform HR functions with artificial intelligence and emerging technology. In today's rapidly changing environment, this role supports efforts that help clients improve workforce access, development, motivation, organization, and culture to enable performance.
+• Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies
+
+About Meta:
+
+Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect. Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the rules of physics.
+
+Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with applications for employment.
+
+Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations due to a disability, please let us know at accommodations-ext@meta.com.
+
+$177,000/year to $247,000/year + bonus + equity + benefits
+
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers benefits. Learn more about benefits at Meta.",False,,,,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3Dok_JuNIFMMWW0XLQAAAAAA%3D%3D&vssid=jobs-detail-viewer,,177K–247K a year,177000.0,247000.0,YEAR,{},,,,ok_JuNIFMMWW0XLQAAAAAA==
+VlZZODNJdmdrakpMWS1Hd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGxGYjNaR1lUZDBURzVPVjFkZk1HNWtaRFZITFhOeGFGQjFSMmxoVDNCdmVFMTFNVFJpTldKRUxUZERZVTFDZVc4d0xTMTJiak42VTFReWJqWnhOMlpVWTB4dE9YRlFVMlkyZW5KZlRtRlRMVkF5TWxOaGIyaDViVkJKYkVWSVV6ZHVZa1pWUkVGV1FtWmlaM1JOY2xCeVR6VktRM3BCZEdkeWFEQnNlVzFrVW5wNGRGTVNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkR1ZYcFJWbUZFVVdkUGJraGZTbE5QVUZKeVREUm5UMlJSVVdkbjo2ODQwMWRkYQ,Data Scientist Project Analytics and Insights Engineer III - ... Jobs,Deloitte,"https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://clearancejobs.com&size=128",,Security Clearance Jobs,Full-time,['FULLTIME'],https://www.clearancejobs.com/jobs/9383805/data-scientist-project-analytics-and-insights-engineer-iii?source=job_search,False,"[{'apply_link': 'https://www.clearancejobs.com/jobs/9383805/data-scientist-project-analytics-and-insights-engineer-iii?source=job_search', 'is_direct': False, 'publisher': 'Security Clearance Jobs'}]","Our Deloitte Human Capital team helps organizations create value through people performance. We help clients reimagine work, the workforce, and the workplace across the enterprise, and transform HR functions with artificial intelligence and emerging technology. In today's rapidly changing environment, this role supports efforts that help clients improve workforce access, development, motivation, organization, and culture to enable performance.
 
 Work you'll do
 
@@ -113,175 +93,221 @@ For individuals assigned and/or hired to work in Virginia, Deloitte is required 
 
 You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.
 
-#CJ2 #GPSHC2026",False,4 days ago,1797206400.0,2026-12-14T00:00:00.000Z,"Arlington, VA",Arlington,Virginia,US,38.8827061,-77.0831211,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DVVY83IvgkjJLY-GwAAAAAA%3D%3D&vssid=jobs-detail-viewer,,113K–188K a year,113000.0,188000.0,YEAR,{},,,,VVY83IvgkjJLY-GwAAAAAA==
-WlVuN01UT2hsd1dzRjg3WkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1Z6UzA0ek9VNXdUVGRUUm1rdGNGQlFiM3BKY2s5YWRFMVRibk01UkZsamVVRlBjekIxVm1VeVdVRlRXVkUwTVZseE9GTlZlblExWmxGak5GSkhRVVYzZEVKb1gwY3dPVVZyTWxsTmRFWkVWRzFZWlcxV1VHdzRaVmhvVXpCdmFuaFFOWGhWVDBSSllWaGhOV2gwWVhveU16aEdhRXhtUnpobVJtbHFia1U0VkVKUGVYVVNGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRlJ6UkJjRlV0VEZCeWFrcGxjRlZvVDBaalJVWmpabTFXYzJOMzo1Mzc5N2Q5Ng,Data Scientist Level 2,Weeghman & Briggs,,,Indeed,Full-time,['FULLTIME'],https://www.indeed.com/viewjob?jk=b5785b1ea77465e4,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=b5785b1ea77465e4', 'is_direct': False, 'publisher': 'Indeed'}]","Data Scientist 2
+#CJ2 #GPSHC2026",False,5 days ago,1797206400.0,2026-12-14T00:00:00.000Z,"Arlington, VA",Arlington,Virginia,US,38.8827061,-77.0831211,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DVVY83IvgkjJLY-GwAAAAAA%3D%3D&vssid=jobs-detail-viewer,,113K–188K a year,113000.0,188000.0,YEAR,{},,,,VVY83IvgkjJLY-GwAAAAAA==
+ekU5cXZDLWZqeWhDRlJiTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVpHTkZOTFNEZDVNSE5sYUVnMVNtSm1NbXhmYldWYWRVeGtUeTEzV2pCcWNVMVBOemx3YjBkak9IZFdWblJIWHpFeUxUTllMWGR3WlVjeVkxQmxTV2hJZGxOMU56ZE1hMWN6YTA0dGRqaEhSV2RmWkV4MlYyZzRVbVZ6VEZGWGRIZGZNMk5QVEZNek1ubFlPVVJvVWpKTWVHeGphVWx0UVc4eU0wUnZibEZZZUZGYVNFOFNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkSFYyVnBXbTlmWmpaRVVHVkVSbVEzVkZCVGMweEhia0U0ZGpSbjozMzFjNjE3Mw,Data Scientist/Engineer - Junior (Remote),SynergisticIT,,,Monster,Full-time,['FULLTIME'],https://www.monster.com/job-openings/data-scientist-engineer-junior-remote-washington-dc--d147b878-9362-4896-bf30-eb8b0936eb8d,False,"[{'apply_link': 'https://www.monster.com/job-openings/data-scientist-engineer-junior-remote-washington-dc--d147b878-9362-4896-bf30-eb8b0936eb8d', 'is_direct': False, 'publisher': 'Monster'}]","Not Getting Interviews? Your Resume Is Invisible Without Current Skills
+Zero interviews means the market never even tested you. Keyword tweaks will not fix an empty project section, an old stack, or a gap with no recent proof. Applicant tracking systems reward relevance, not volume.
+JOPP rebuilds the signal employers scan for: current technologies, real projects, certifications, and a resume that tells a true story. After you are ready, we market you directly to a large tech-client network instead of hoping a portal notices you.
+Ideal candidates include recent grads, people with gaps, laid-off professionals, and those who have experience but no callbacks. Roles in view include entry-level software programmers, Java full stack developers, Python/Java developers, data analysts, data engineers, data scientists, and machine learning engineers.
+If the inbox is quiet, change the product you are selling: you. Upskill first, then distribution.
+We Focus on Java /Full stack/Devops and Data Science /Data Engineers/Data analysts/BI Analysts/ Machine learning/AI candidates
+Ideal Candidates:
+• Recent grads in CS, Engineering, Math, or Statistics with limited or no job experience
+• Jobseekers who had layoffs due to Downsizing and want to get in demand tech stack
+• Professionals seeking a career switch to tech
+• Candidates with career gaps or lacking real-world experience
+• Individuals looking to boost their skill portfolio for better job prospects
+• Computer Science grads with limited or no job experience
+• Students who recently finished their Bachelor's or Master's programs
+• Those struggling to land interviews despite having experience
+• Please check below links:
+• Event videos (OCW, JavaOne, Gartner): https://fast.wistia.com/embed/channel/k4mlq69ekl
 
-Location: Annapolis Junction, MD | Onsite Clearance Required: TS/SCI with Polygraph Employment Type: Full-Time Salary Range: $135,600-$150,700
+USA Today feature
 
-Join a Growing Team at WeeghmanBriggs
+Explore JOPP: https://www.synergisticit.com/jopp/
+Contact: https://www.synergisticit.com/contact-us/
+• * please read our blogs
+• Why do Tech Companies not Hire recent Computer Science Graduates | https://www.synergisticit.com/why-tech-companies-dont-hire-recent-cs-graduates/
+• Technical Skills or Experience? | Which one is important to get a Job? | https://www.synergisticit.com/tech-skill-or-experience-which-one-is-more-important-for-a-jobseeker/
 
-WeeghmanBriggs is seeking a motivated and mission-driven Data Scientist 2 to support critical government initiatives in Annapolis Junction, MD.
+SynergisticIT JOPP is good for candidates with gaps because it helps rebuild momentum through structured upskilling, practical project work, resume improvement, interview preparation, and job-search support. Instead of applying randomly, candidates can work toward a more current and employer-ready profile.
+Start your progress— Contact us and start with a plan.
+Please note: Resume databases are shared with clients and interested clients will reach out directly if they find a qualified candidate for their req.
 
-Founded in 2016 by Anthony Jordan, WeeghmanBriggs specializes in delivering high-impact analytical services to Government Agencies and private organizations. Since our founding, we have partnered with a range of federal entities and private corporations, earning a strong reputation as a trusted, results-driven company with an exceptional team of professionals.
+Resume submissions may be shared with our JOPP team database also. Please unsubscribe if contacted or if you don't want to be contacted please don't submit your resume.
 
-As we continue to expand across current programs and upcoming contract awards, we are looking for talented individuals who want to contribute, grow, and build something meaningful alongside us.
+Remote
 
-At WeeghmanBriggs, you're more than a number, you're part of the team. We've built a culture where your opinion matters, your voice is heard, and your contributions make a direct impact on mission success. Our growth creates opportunity for advancement, leadership visibility, and long-term career development while maintaining the supportive, close-knit environment that sets us apart.
+Skills:
+Artificial Intelligence (AI), Business Intelligence, Candidate Pipeline, Computer Science, Data Analysis, Data Science, DevOps, Java, Machine Learning, Mathematics, Python Programming/Scripting Language, Right-Sizing, Sales, Software Engineering, Statistics
 
-If you're ready to grow your career while supporting important national missions, we'd love to connect with you.
+SynergisticIT
 
-Your effort and expertise are crucial to the success and execution of this impactful mission. This opportunity supports a team of Data Scientists, Cryptologic Computer Scientists, Cryptanalytic Computer Scientists, Cryptologic Cyber Planners, Intrusion Analysts, Protocol Analysts, Signals Analysts and Reverse Engineers, responsible for improving, protecting, and defending our Nation's Security.
+SynergisticIT is a California-based technology company specializing in software development solutions. Founded in 2010, it focuses on building scalable and efficient applications for businesses across various industries.
 
-Job Description:
+The company provides custom software development services, including application design, system integration, cloud solutions, and technology upgrades. Its development approach emphasizes agility, innovation, and aligning solutions with client needs.
 
-• We are seeking a Data Scientist to leverage data in MDRs focused on data integrity, value assessment, and assessing data size and types. You will work with analytics and connect the dots between decision making frameworks from enablers to back end support. You will also shape the development and modernization of tool systems and processes for end to end data management requirements.
+SynergisticIT works with organizations of different sizes, helping them adapt to evolving digital demands through reliable and high-quality software. By combining technical expertise with a results-driven mindset, the company aims to deliver solutions that enhance business performance and support long-term growth.
 
-The Level 2 Data Scientist shall possess the following capabilities:
+Overall, SynergisticIT positions itself as a bridge between talent and opportunity in the technology sector. By integrating consulting, development, and upskilling services, the company aims to create value for both organizations seeking skilled professionals and individuals pursuing careers in IT.
 
-• Foundations: (Mathematical, Computational, Statistical).
+2010
 
-• Data Processing: (Data management and curation, data description and visualization, workflow and reproducibility).
+Website:
+https://www.synergisticit.com/jopp/",True,,,,Anywhere,,,,,,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DzE9qvC-fjyhCFRbNAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,zE9qvC-fjyhCFRbNAAAAAA==
+YTdXSWN5LWZXRHNHaXl2aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWhEYzBaMlVsVndhekpTYW5KV2ExVmllR1pNWTFoWlFWRlZSMXBHYnpGWGRUbDRVRU5RTVZkRWNGaFJkbFozU0d3d1RFVnVNRTEyZG1WUmFIVndPRlpXTjBOSVZtdFFVRWN6VmpkaUxYUldVVXN4TkVSSlZuYzBWVEF6UTJkNWFFRnJPVEJHZFVKbFpDMXZRMmxLTWpCWVNuUXRkVk5PUzJFeVVWbE1ZVlpNY25adldrTVNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkSWIyRk1RazU2YVhReFFWcGpWRWhCVEhsTGEzUkxRek5EY1dOQjo0OTNjMWFkYQ,"Data Scientist, Python and Databricks",Peregrine Advisors,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLy4kGpTRLXEB6ZOnSPyBYN1ujflgcKsj4jy0z&s=0,,LinkedIn,Full-time,['FULLTIME'],https://www.linkedin.com/jobs/view/data-scientist-python-and-databricks-at-peregrine-advisors-4498856763,False,"[{'apply_link': 'https://www.linkedin.com/jobs/view/data-scientist-python-and-databricks-at-peregrine-advisors-4498856763', 'is_direct': False, 'publisher': 'LinkedIn'}]","Description
 
-• Modeling, Inference, and Prediction: (Data modeling and assessment, domain-specific considerations).
+About Peregrine
 
-• Ability to make and communicate principal conclusions from data using elements of mathematics, statistics, computer science, and applications-specific knowledge.
+Peregrine Advisors is a rapidly growing AI and data innovation hub helping government solve hard problems and deliver better outcomes. We work across the full lifecycle—from strategy and governance through architecture, engineering, analytics, AI, visualization, and training—for clients including the SEC, PCAOB, DDOT, and DCAA.
 
-• Ability to use analytic modeling, statistical analysis, programming, and/or another appropriate scientific method, develop and implement qualitative and quantitative methods for characterizing, exploring, and assessing large datasets in various states of organization, cleanliness, and structure that account for the unique feature and limitations inherent in Customer data holdings.
+Our clients describe our support as “absolutely excellent” and our people as “instrumental to organization’s success.” Winner of the United Nations COP27 Datathon, our work has earned all Exceptional CPARS ratings, SEC Chair’s Awards, the SEC Vision Award, and recognition from FDA leadership.
 
-• Translate practical mission needs and analytic questions related to large datasets into technical requirements and, conversely, assist others with drawing appropriate conclusions from the analysis of such data.
+We are also built differently. Peregrine is the first and only social enterprise organized as a Benefit Corporation and SBA 8(a) company focused on AI and data for government. We believe business success should create client value, social value, and opportunity for our people.
 
-• Effectively communicate complex technical information to non-technical audiences.
+As we enter our next stage of growth, we need dependable, motivated, and skilled people who have a combination of intellectual curiosity and intellectual courage. With new clients, larger programs, and expanding responsibilities, the people joining Peregrine now will have the opportunity to help shape the company we become.
 
-Qualifications:
+People first. Ownership always.
 
-• Bachelor's Degree with 3 years of relevant experience, associate's degree with 5 years of experience may be considered for individuals with in-depth experience that is clearly related to the position.
+We solve problems through people, process, and technology, in that order. Technology matters, but people make transformation happen. That principle defines our culture. Trust and motivation are the foundational pillars of delivery on which our skills stand. We hire people we can trust, who care deeply about what they do, take ownership, learn quickly, help one another, and refuse to walk past a problem because it belongs to someone else.
 
-• Bachelor'sDegree must be in Mathematics, Applied Mathematics Statistics, Applied Statistics, Machine learning, Data Science, Operations Research, or Computer Science or a degree in a related field (Computer Information Systems, Engineering), a degree in the physical/hard sciences (e.g. physics, chemistry, biology, astronomy), or other science disciplines with a substantial computational component (i.e. behavioral, social, or life) may be considered if it included a concentration of coursework (5 or more courses) in advanced Mathematics (typically 300 level or higher, such as linear algebra, probability and statistics, machine learning) and/or computer science (e.g. algorithms, programming, , data structures, data mining, artificial intelligence). College-level requirement, or upper-level math courses designated as elementary or basic do not count.
+At Peregrine, you are not joining simply to fill a position. You are joining a team, taking ownership of a mission, and helping build a company. If that excites you, we should talk.
 
-• Broader range of degrees will be considered if accompanied by a Certificate in Data Science from an accredited college/university.
+At Peregrine Advisors, you will build, evaluate, and put into production the machine learning and generative AI models a federal agency relies on. But we hire people, not seats. As the work evolves, you will learn new systems and tools, take on greater responsibility, and help develop the firm's capabilities, tools, and lines of business. We move our best to where the hardest problems are.
 
-• Relevant experience must be in designing/implementing machine learning, data science, advanced analytical algorithms, programming (skill in at least on high level language (e.g. Python), statistical analysis (e.g. variability, sampling error, inference, hypothesis testing, EDA, application of linear models), data management (e.g. data cleaning and transformation), data mining, data modeling and assessment, artificial intelligence, and/or software engineering.
+This is a full-time W-2 position with a salary of $110,000 to $140,000 per year. It is a remote position. The initial engagement requires United States citizenship; dual citizenship and green card holders are prohibited by the contract terms. It also requires the ability to satisfy the required suitability, security, and access requirements.
 
-CompensationBenefits
+Your first project
 
-The projected salary range for this position is $135,600-$150,700, dependent upon experience, qualifications, and contract requirements.
+Your First Project Will Likely Have You Taking Models And AI Agents From Experiment To Production On Azure Databricks, With The Evaluation Evidence To Show They Work. Depending On The Assignment, You May
 
-At WeeghmanBriggs, we believe our people are our greatest strength. We offer a competitive benefits package designed to support you both professionally and personally.
+• Develop and train machine learning models on Azure Databricks, tracking experiments, models, and versions in MLflow.
+• Build reusable features in the Databricks Feature Store, and serve models through Databricks Model Serving.
+• Build retrieval and agent applications with Agent Bricks and Databricks AI Search (formerly Vector Search), using Azure OpenAI models through Microsoft Foundry.
+• Evaluate model and agent quality with MLflow evaluation, including large language model (LLM) judges, labeled test sets, and human review.
+• Monitor models in production for drift and quality, and write the documentation a model review asks for.
 
-Learn more about our comprehensive benefits here: https://weeghmanandbriggs.com/summary-of-employee-benefits/
+You deliver models the agency can trust and explain. You measure quality before and after release, record what each model is for and where it fails, and leave the team pipelines it can retrain and rerun without you.
 
-Equal Employment Opportunity
+This is where you start, not the shape of your career here.
 
-WeeghmanBriggs is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment regardless of race, color, religion, sex, national origin, disability, veteran status, or any other characteristic protected by federal, state, or local laws.",False,17 hours ago,1797534000.0,2026-12-17T19:00:00.000Z,"Jessup, MD",Jessup,Maryland,US,39.1492746,-76.7752493,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DZUn7MTOhlwWsF87ZAAAAAA%3D%3D&vssid=jobs-detail-viewer,,136K–151K a year,136000.0,151000.0,YEAR,{},,,,ZUn7MTOhlwWsF87ZAAAAAA==
-TjVPSFhtelJEMGZaZ1ZLMUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamhEYlhOVlN5MVJSakF0YzB4NWFuSnlXVEZTWmtOb1NWSjBabGM1WWpGSFFuWm1OMVpvTlZWYVJraFFkVkZvZFhSRFJGSnZhSGRtVXpoRlVVdE9SM3BXZFZOS1NEQlFhbFphWDFGSlREazFVbTFYTkhWWU1VUnllRm8zTVRkWmFuQnZOM1p4V1RnMWJ6SndjMlpHVmpad1pEWkxkRmxKUlZOcmRGaGpTamcwYWs1ak1qZ1NGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRk1EUllRbmRtZDB0VmNHUjVkbUkyY2xKd1FsQTFjVWRUTlZkMzowZmI2MzFjZg,Junior Data Scientist,Black Canyon Consulting,,,Indeed,Full-time,['FULLTIME'],https://www.indeed.com/viewjob?jk=f277da9e3595b579,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=f277da9e3595b579', 'is_direct': False, 'publisher': 'Indeed'}]","Overview
+Requirements
 
-Black Canyon Consulting (BCC) is searching for a Junior Data Scientist. This position supports research data analysis, dissemination, and scientific programming activities related to critical illness, infectious diseases, and related conditions of high national priority..
+• 4+ years of data science or machine learning engineering experience, including models deployed to production
+• Bachelor's degree
+• Python for data science and machine learning, including pandas, scikit-learn, and PySpark
+• Hands-on Azure Databricks work, including MLflow for experiment tracking and model management
+• Deploying and monitoring models in production, including model serving, versioning, and drift monitoring
+• Building LLM applications, including retrieval-augmented generation (RAG)
+• Evaluating model and LLM output against defined metrics, test sets, and human review
+• Structured Query Language (SQL) and Git-based version control
+• Delivery experience in a federal government environment, working to its security, access, and review processes
+• Proficiency in writing, PowerPoint, and Excel
+• United States citizenship; dual citizenship and green card holders are prohibited by the contract terms
+• The ability to satisfy the required suitability, security, and access requirements
 
-Job Description
+Preferred
 
-The Data Engineer will design, implement, maintain, and optimize data pipelines, APIs, data transformation workflows, and supporting infrastructure. This position will work with databases, data lakes, data warehouses, feature stores, and other data platforms to ensure information can be efficiently ingested, transformed, accessed, and used by analytical and AI-enabled systems.
+• Experience on a federal system accredited at Impact Level 5 (IL-5) or higher
+• Experience supporting the Department of War (DoW), also known as the Department of Defense (DoD), or an active or former federal security clearance
+• Agent Bricks, Databricks AI Search (formerly Vector Search), or MLflow 3 evaluation for generative AI
+• Experience with a second managed machine-learning platform, such as Azure Machine Learning, Amazon SageMaker, or Google Vertex AI
+• Azure OpenAI or other models in Microsoft Foundry
+• Databricks certification, or a Microsoft Azure AI or data science certification
+• Model risk management or model validation experience, including the documentation a model review asks for
+• Familiarity with artificial intelligence (AI)-assisted developer tooling
 
-The Data Engineer will also develop and maintain ETL/ELT processes, feature engineering workflows, and service layers that expose data or model endpoints to downstream systems and applications.
+Who You Are
 
-Required Skills
+You care whether a model works, not only whether it trains. You define what good looks like before you build, test against it, and say so when a model is not ready. You experiment, fail, learn, and repeat quickly. You would rather own an outcome than be handed a task.
 
-• Expertise in R or Python for statistical analysis and data manipulation
+What You Bring
 
-• Experience using NLP techniques including named entity recognition, text classification, or information extraction to process data
+• Hands-on machine learning on Azure Databricks, including MLflow, feature engineering, and model serving.
+• Working experience building LLM applications, including retrieval and evaluation.
+• The evaluation discipline that production models demand, including test sets, metrics, and monitoring.
 
-• Experience with LLM prompt engineering, retrieval-augmented generation, and LLM fine-tuning to extract structured information from unstructured data
+You adapt your development workflow as AI tools evolve, using them to help implement, test, and improve the components you own. You give the tools clear context, review and test their output, and remain accountable for the code you deliver.
 
-• Working knowledge of standard machine learning methods relevant to health data
+When we talk
 
-• Ability to critically evaluate AI/ML methods for appropriateness, bias, and validity in a clinical research context
+Be prepared to discuss a difficult problem you worked through, the decisions you made, what happened, and what you learned.
 
-• Strong oral and written communication skills, including the ability to translate technical findings for clinical/non-technical collaborators
+Benefits
 
-• Ability to work collaboratively with physician and clinical subject matter experts
+Medical, dental, and vision with the employee premium fully paid and half of dependent premiums; employer-paid life, accidental death, and short-term and long-term disability insurance; a 401(k) with an employer match of up to 4% of salary; unlimited paid time off; and sponsored professional certifications and continuing education.
 
-• Detail-oriented, with strong data quality assurance habits
+What We Offer
 
-• Strong analytical, organizational, and time-management abilities
+You will work alongside developers, engineers, data scientists, architects, and strategists, on work ranging from strategy to implementation. We support your development across assignments and clients through extensive onboarding, sponsored professional certifications such as the Data Management Capability Assessment Model (DCAM) and Amazon Web Services (AWS) technical certifications, and rotation across functions to expand your skills and perspective. The mission is real, the problems are hard, and you own what you ship.
 
-• Working knowledge of MS Office Suite
+What We Commit To
 
-• Working knowledge of SQL and relational database management systems (DBMS)
+As a Benefit Corporation, our commitment runs three ways: real, measurable value for our clients; government that works better for the public; and a team that makes everyone in it better.
 
-Preferred Skills
+We hire people who want to help build the firm, not just work at it. If that is you, apply.
 
-• Experience with common NLP/ML libraries
+Peregrine Advisors is an equal opportunity employer.
 
-• Familiarity with clinical NLP tools or frameworks
+Peregrine exclusively works with OPEN Data Jobs to recruit our team. Register with OPEN Data Jobs to be considered for this and future openings.",True,11 days ago,1796688000.0,2026-12-08T00:00:00.000Z,Anywhere,,,,,,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3Da7WIcy-fWDsGiyviAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,a7WIcy-fWDsGiyviAAAAAA==
+RkZhbWcxekdpSklfX0RIaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVJxYlZoTFMyRm9lbU5qUmkxemRUSlZjRFJGTUdKUE9YTjJVVWd0VDJSVFdUbDZZbUpXY25sU1JHSndNWEZ0YW5KU01FbFVaR1ZOYWtoUE5VNXZTVGR5WW5OalJYZHpXREZKVEVJdFJuWmxZa2hwZWs1dVJsbExjVmxKVG5wMk1qQldVM1JuWDNoNmJ6ZEpaVXhTUjNGb1JGRnFiRkU1TTI5V2IybDZSRkU0UjJ0amFEQVNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkSFJYSjBTSGxGWVVkc1MxSXllVmhYWW1kSFlrNDBRVWN0ZG5KUjo2ZDU2MzkwZA,Sr. Data Scientist,Sierra7,,,Monster,Full-time,['FULLTIME'],https://www.monster.com/job-openings/sr-data-scientist-washington-dc--e5b6791e-d9a4-41fb-88bf-681ff977ac13,False,"[{'apply_link': 'https://www.monster.com/job-openings/sr-data-scientist-washington-dc--e5b6791e-d9a4-41fb-88bf-681ff977ac13', 'is_direct': False, 'publisher': 'Monster'}]","The Sr. Data Scientist will develop and apply advanced analytical, machine learning, statistical, and simulation methods to investigative, secuirty, corruption, criminal-actively, and performance problems.
 
-• Experience with vector databases or embedding-based retrieval for text/document search
+Position Requirements:
+Conduct exploratory analysis and large-dataset manipulation.Develop machine-learning, AI, statistical, modeling, and simulation approaches.Create reproducible analytical processes and refine decision models.Develop SQL queries and integrate data from multiple systems.Support ontology development and investigative use cases.Validate results, document methods, and brief decision-makers.Coordinate with analysts and subject-matter experts to ensure operational relevance.
 
-• Data visualization experience
+Skills:
+Analysis Skills, Artificial Intelligence (AI), Data Science, Machine Learning, Ontology, SQL (Structured Query Language), Simulation, Statistical Modeling, Training Data Sets, Use Cases
 
-• Version control and documentation experience
+Sierra7",False,17 days ago,1796169600.0,2026-12-02T00:00:00.000Z,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DFFamg1zGiJI__DHhAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,FFamg1zGiJI__DHhAAAAAA==
+NVo3Mmptb3E5THlzdThWdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk53WjNsRU0zbzVjRlE1TW1vemMwWjVhRWRYU1Zabk9IQktWVnBCVmpRMU9EVk9iVTE2UTFCc1MzTkVZWEZMYW5keWVHOHpNVlZET1hOUFRWTklWSEYwZVdoU2FEVlpjMWxzV0dWNVIxUXhZVkZuVkVsMmIyMVBRMnRDU210RllVVk5abmROUkZZM1RFUXpWRjlxWjJoMWFEZzJlbTVXWkhwb2MybFNUMlZUUzNnMGFHOFNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkR1oyeDZlVTR6Umpsa05EZDNlRkJ0Vm1sUE9ITkRlbTlmVEY5QjpmMjhhN2I2YQ,"Data Scientist, Mid","Clear Resolution Consulting, LLC",https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQodh_7LNIJDMBlKNbzRUXSfaohKj8pVPZRDefj&s=0,,ApplicantStack,Full-time,['FULLTIME'],https://crc.applicantstack.com/x/detail/a2klp8ayu8z5,False,"[{'apply_link': 'https://crc.applicantstack.com/x/detail/a2klp8ayu8z5', 'is_direct': False, 'publisher': 'ApplicantStack'}]","Job Name: Data Scientist, Mid
 
-• Familiarity with administrative claims and/or EHR data
+Level: Mid
 
-• Prior experience in an academic, clinical, or biomedical research setting
+Location: Joint Base Anacostia-Bolling
 
-• Understanding of data privacy and regulatory requirements relevant to health data
+Remote Work: No
 
-• 5 years of strong healthcare data background
+Required Clearance: TS/SCI with CI Polygraph
 
-Benefits and Salary
+Position Type: Immediate Opening
 
-We attract the best people in the business with our competitive benefits package that includes medical, dental and vision coverage, 401k plan with employer contribution, paid holidays, vacation, and tuition reimbursement.
+RESPONSIBILITIES:
 
-If you enjoy being a part of a high performing, professional service and technology focused organization, please apply today!",False,,,,"Bethesda, MD",Bethesda,Maryland,US,38.9848328,-77.09431719999999,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DN5OHXmzRD0fZgVK1AAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,N5OHXmzRD0fZgVK1AAAAAA==
-eERhY2QyeDkzX0tDc0V0dEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWhKTUVwemFVUnZPWHB5YzNKYVJIWTBObmxTYmxJMlowcDZPRkJzYjBnNVMweGhOWGRuTFZkUFdVbE5NRkpyZUhodGNWSjFhM1ZLWVVaaVFVOW1aRXBVUW1OeldFZEJaVFpqTUc5VFNFNVJZWGRLVTNSdU5HdE1iVGhvVWtoVlZFOUZPVkkyVGs1dFNFczFZbWxJTVROMVRqaHhZa3hEYUZGSExXZEpUVTk1VERKRlUzVVNGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRlVVNUxTMkU1U1VWUVNrdHJRVnBQYUUxSU1VTmZZVXhFZFVOUjpjMjFkZDA5MA,Data Scientist Senior - TS/SCI w/poly,General Dynamics Information Technology,"https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gdit.com&size=128",,GDIT,Full-time,['FULLTIME'],https://www.gdit.com/careers/job/b0a24457b/data-scientist-senior-tssci-wpoly/,False,"[{'apply_link': 'https://www.gdit.com/careers/job/b0a24457b/data-scientist-senior-tssci-wpoly/', 'is_direct': False, 'publisher': 'GDIT'}]","Program Overview
+• Experience in data science/engineering/analytics, statistics, computer science, or related fields
 
-GDIT delivers critical all‑source intelligence on foreign military and civilian cyber actors, their supporting infrastructure, and the broader ecosystems in which these capabilities operate. This intelligence directly supports foundational military intelligence (FMI) requirements for the joint force and ensures alignment with the mission portfolios.
+• Possession of excellent verbal and written communication skills
 
-On this program, GDIT provides a broad range of analytic and mission‑enabling support to produce operationally relevant FMI and scientific and technical intelligence (S&TI) for cyberspace operations. Our support is not limited to analysis; we engage across the entire intelligence cycle planning, collection, processing, exploitation, production, and dissemination while also executing integrated mission management functions.
+• Possession of excellent interpersonal skills and demonstrated experience collaborating in teams
 
-All support is focused on enhancing the customers’ ability to enable both defensive and offensive cyberspace operations.
+• Experience in or ability to perform testing and evaluation of AI/ML models
 
-Position Overview - Data Scientist (AI/ML Engineer)
+• Experience supporting DoW and/or IC clients
 
-The Data Scientist (AI/ML Engineer) designs, implements, and secures production ML systems for classified intelligence missions, including hardened architectures and microservices, containerized/clustered deployments, RMF/OPSEC compliance, model optimization for constrained environments, and integration with mission systems and sensors.
+MINIMUM REQUIREMENTS:
 
-The engineer handles secure code and model practices, performance tuning, and automated secure build/deployment pipelines, coordinating with security/SSO personnel to prevent inadvertent disclosure during agile prototyping. The role advances AI capabilities by designing and evaluating new analytic methods, conducting independent research, and incorporating emerging technologies to enhance all‑source intelligence production, knowledge management, and analytic tradecraft.
+• SECURITY CLEARANCE: A current & active TS/SCI clearance with CI Polygraph
 
-The Data Scientist applies advanced statistical methods, builds semantic automation workflows, strengthens knowledge‑graph reasoning, improves entity extraction and summarization, and performs multi‑INT analytic augmentation via ML. The role supports tool and workflow modernization, scripts in R/Python/SQL, manages disparate data sources, evaluates AI/ML techniques for risks, biases, and limitations, and contributes incremental capability enhancements and analytic outputs on emerging military technologies worldwide.
+• EDUCATION:
 
-Responsibilities:
-• Design, implement, and secure production ML systems for classified environments, including hardened architectures, microservices, containerized/clustered deployments, RMF/OPSEC compliance, and integration with mission systems.
-• Conduct secure code and model handling, performance tuning, and automated secure CI/CD (e.g., Jenkins/GitLab); coordinate with SSO/security to prevent inadvertent disclosure.
-• Design, develop, and evaluate leading‑edge AI technologies and new analytic methodologies for all‑source analysis, assessments, workflows, dissemination, and knowledge management, applying advanced statistical/mathematical techniques and large‑data multi‑INT analytics.
-• Use LLMs, NLP, and ML to automate ontologies and semantic workflows; support automation of entity extraction, recognition, and summarization; and augment/automate all‑source analytic processes with AI/ML.
-• Develop and refine semantic data‑retrieval and reasoning over knowledge graphs using GraphQL, SPARQL, SHACL, SQL, and other query frameworks, ensuring semantic accuracy and interoperability.
-• Evaluate AI, data‑science, and advanced analytic methods for risks, biases, and limitations; deliver incremental enhancements to analytic tools, capabilities, workflows, and methods.
-• Perform continuous independent research across government, industry, and academia; investigate, prototype, and evaluate technologies that enhance all‑source intelligence analysis and brief senior leadership on mission applicability.
-• Write R/Python scripts, apply SQL, manage and merge disparate datasets, perform statistical analysis, and apply data‑mining algorithms to support mission analytics.
-• Maintain proficiency with TensorFlow/PyTorch, Docker, Kubernetes, GPU/HPC workflows, secure software‑development practices, and model‑optimization techniques; leverage prior ML and automated predictive‑analytics experience and a professional or graduate‑level data‑science certificate.
+• Bachelor's degree and 7+ years of experience required
 
-Education and Desired Experience:
+• OR HS/GED and a 11+ years of experience
 
-Master’s degree with 12 years related experience or Bachelor’s degree with 17 years’ experience.
+• Additional Qualifications:
 
-Maintain or pursue preferred qualifications including Certified Kubernetes Administrator, cloud GovCloud (AWS/Azure Gov) experience, and RMF/security training.
+• Degree in quantitative social science, statistics, data science, or computer science
 
-GDIT IS YOUR PLACE
+• Experience with LLMs
 
-At GDIT, the mission is our purpose, and our people are at the center of everything we do.
+• Experience performing or supporting all-source analysis
 
-Growth: AI-powered career tool that identifies career steps and learning opportunities
+COMPENSATION
 
-Support: An internal mobility team focused on helping you achieve your career goals
+CRC offers a generous benefits package for full time employees, including 4 weeks PTO accrual for new employees with increases at milestone anniversaries, 11 paid holidays, employer-paid life and disability insurance, optional supplemental life insurance, family health, dental and vision benefits with no waiting period, 401(k) with up to 6% employer match available after 30-day waiting period, generous tuition assistance for higher education or career related certifications, flexible work schedules, and opportunities for referral bonuses.
 
-Rewards: Comprehensive benefits and wellness packages, 401K with company match, and competitive pay and paid time off
+Base salaries at CRC are determined by various factors, including work location, an individual’s education, knowledge, skills, experience, as well as contract-specific affordability and organizational requirements. The projected salary range for this position is $100,000 to $130,000. The estimate displayed represents the typical salary range for this position and is just one component of CRC’s total compensation package.
 
-Community: Award-winning culture of innovation and a military-friendly workplace
+Clear Resolution Consulting (CRC), our employees are the heart and spirit of our company. We rely on their dedication to excellence and their knowledge of our client’s requirements to help them meet their most complex challenges . Our employees' blend of technical skills, innovation and dedication drives our continued success, and we take our responsibility to them seriously.
+At CRC you'll find a fulfilling career and a great place to work — one that challenges you, fuels your need for creativity and innovation, and inspires teamwork and mutual respect. We are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex (including pregnancy and gender identity), national origin, political affiliation, sexual orientation, marital status, disability, genetic information, age, membership in an employee organization, retaliation, parental status, military service, any other non-merit factor, or any other characteristic protected by law.
 
-OWN YOUR OPPORTUNITY
-Explore a career in intelligence at GDIT and you’ll find endless opportunities to grow alongside colleagues who share your passion for securing the mission.
+Why work at CRC
 
-#CICADAS",False,17 days ago,1796083200.0,2026-12-01T00:00:00.000Z,"College Park, MD",College Park,Maryland,US,38.989696699999996,-76.93776,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DxDacd2x93_KCsEttAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,xDacd2x93_KCsEttAAAAAA==
-aVZ3UDYtLXdGcXVaVEs3ckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEZXTUU0eU4xRmxRbEZzVjBzMlNtUkJORnByV2pWSU1sUnlXVTlCUVU1WGFFUkNla3RFZFZWMlJWRlJiSFJtUTBabWFVcFFXa0l3V0dsVldtbFZSbFpaZUVFNE1HUkhkbEYyY0ZCS1VFNXJTM2hmU0hSdlgwcFZZemxJVjFaaVdUaEdZMUpHY2pFMVJFOTFTVlZOZFVoMFlWY3lVSGhhY1hOSGJrUklPVlpYY0VwRVp6SVNGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRlYweHFNbkZqY2s4eE5YWlFSV2hVYUY4Mk1qSjBaMjkwU1Mxbjo2MzEzNmI4Ng,Cleared Data Scientist - Managing Consultant,Guidehouse Inc.,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jAyQEJS0WE4ZhTtT-Z3nMl_vpOGKj5W_xpOH&s=0,,Indeed,Full-time,['FULLTIME'],https://www.indeed.com/viewjob?jk=a28ce7c3e6cb26f7,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=a28ce7c3e6cb26f7', 'is_direct': False, 'publisher': 'Indeed'}]","Job Family:
+CRC is a small business supporting customers across the Intelligence Community and DoD both as a Prime and subcontractor.  We provide opportunities to work challenging assignments which have impact to National Security and support you as a member of the team; you’re not just a number, we know your name, your career goals, and support you in your growth.  We are proud awardees of the Gold Award 2023 for hiring and supporting veterans (U.S. Department of Labor) and are officially certified as a Virginia Values Veterans (V3) Company. 
+
+While CRC is small there is still an opportunity for team members to grow within our structure.  We foster an entrepreneurial spirit and provide opportunities for rewarding, challenging work to meet your goals.  Tuition Assistance is available to support your educational and certification growth needs.
+
+Being a small company, our Program Management Office is agile and efficient, which has been validated by multiple industry awards over the past two years.  ONCON ICON Top 50 Chief Operations Officer 2022 and 2023, Top 50 Operations Team 2023, Top 100 Talent Acquisition Team 2023.",False,,,,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3D5Z72jmoq9Lysu8VvAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,5Z72jmoq9Lysu8VvAAAAAA==
+aVZ3UDYtLXdGcXVaVEs3ckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVjlEY25KQmExWjZORGgwY1RrMFgzTnBWbGR4U0ZCVk1EVlJZMGd6VlRaT2JtdzJla3R3TVRSSE0wZElUVWRzWjNVNVVUWm9RVXB3ZGxwaFYxUTVVek10UVZwNkxYQkdjakZ0WkdONU5HdFNjVTlJWDJwS2RFUkZZamxaWWxCZmJVWXRZUzFLTW1veWFUaDRaM0ZpTkZOclJXcEVaMlZQYVhSSWJXbEpiRGxJVUhkVU9XOFNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkRk9GUXRPRUZKV1dreFFrZDRVek5VWjJOTmNEZHRlSE5qYTJWUjo2MzEzNmI4Ng,Cleared Data Scientist - Managing Consultant,Guidehouse Inc.,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jAyQEJS0WE4ZhTtT-Z3nMl_vpOGKj5W_xpOH&s=0,,Indeed,Full-time,['FULLTIME'],https://www.indeed.com/viewjob?jk=a28ce7c3e6cb26f7,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=a28ce7c3e6cb26f7', 'is_direct': False, 'publisher': 'Indeed'}]","Job Family:
 Data Science Consulting
 
 Travel Required:
@@ -433,69 +459,8 @@ All communication regarding recruitment for a Guidehouse position will be sent f
 
 If any person or organization demands money related to a job opportunity with Guidehouse, please report the matter to Guidehouse’s Ethics Hotline. If you want to check the validity of correspondence you have received, please contact recruiting@guidehouse.com. Guidehouse is not responsible for losses incurred (monetary or otherwise) from an applicant’s dealings with unauthorized third parties.
 
-Guidehouse does not accept unsolicited resumes through or from search firms or staffing agencies. All unsolicited resumes will be considered the property of Guidehouse and Guidehouse will not be obligated to pay a placement fee.",False,7 days ago,1796947200.0,2026-12-11T00:00:00.000Z,"Arlington, VA",Arlington,Virginia,US,38.8827061,-77.0831211,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DiVwP6--wFquZTK7rAAAAAA%3D%3D&vssid=jobs-detail-viewer,,130K–216K a year,130000.0,216000.0,YEAR,{},,,,iVwP6--wFquZTK7rAAAAAA==
-bVpYUlF0N1VvR19XS0hzMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWh3ZVRsbU1uaHNSMmw2TUVOZk9UWlRSMmRQUzBoTGVIVk1kSGg0VEVKSFNubFpNMFZ4YUVSVExUQllWVEpvUkRsRVVYQk1TR1ZTWm5kS2NFeExTbEZHTkZZM2NpMUhPWFZzUjJ0Vk4yNHdibDlrVHpSRVJUSktOM0JNTmxka1pqQTNkVUZhUTJWcWN6YzBYMEpOT0U1TE9VMDJXa1l6ZERsU05tWTBORFJrU0Rsd1gzSVNGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkR1gydGxlbmR1T1c1NlZIaHVVbWs1WkVKMVNscE1kbFZpUlcxbjoxYTUyMzAwZQ,"Data Scientist, Mid Jobs",Booz Allen Hamilton,"https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://clearancejobs.com&size=128",,Security Clearance Jobs,Full-time,['FULLTIME'],https://www.clearancejobs.com/jobs/9388003/data-scientist-mid?source=job_search,False,"[{'apply_link': 'https://www.clearancejobs.com/jobs/9388003/data-scientist-mid?source=job_search', 'is_direct': False, 'publisher': 'Security Clearance Jobs'}]","Job Number: R0255362
-
-Data Scientist, Mid
-
-The Opportunity:
-
-As a data scientist, you're excited at the prospect of unlocking the secrets held by a data set, and you're fascinated by the possibilities presented by IoT, machine learning, and artificial intelligence. In an increasingly connected world, massive amounts of structured and unstructured data open new opportunities. As a data scientist at Booz Allen, you can help turn these complex data sets into useful information to solve global challenges. Across private and public sectors-from fraud detection to cancer research to national intelligence-we need you to help find the answers in the data.
-
-On our team, you'll use your leadership skills and data science expertise to create real-world impact. You'll work closely with clients to understand their questions and needs, and then dig into their data-rich environments to find the pieces of their information puzzle. You'll guide teammates and lead the development of algorithms and systems. You'll use the right combination of tools and frameworks to turn sets of disparate data points into objective answers to advise your clients as they make informed decisions. Ultimately, you'll provide a deep understanding of the data, what it all means, and how it can be used.
-
-Work with us as we use data science for good.
-
-Join us. The world can't wait.
-
-You Have:
-
-• 2+ years of experience with data exploration, data cleaning, data analysis, data visualization, or data mining
-• 2+ years of experience with statistical and general-purpose programming languages for data analysis
-• 2+ years of experience analyzing structured and unstructured data sources
-• Experience developing predictive data models, quantitative analyses and visualization of targeted data sources
-• Experience with machine learning models, including Statistical Regression, Nearest Neighbors, NLP, Random Forest, or XGBoost
-• Top Secret clearance
-• Bachelor's degree
-
-Nice If You Have:
-
-• Experience in the development of algorithms leveraging Python or SQL/NoSQL
-• Experience with visualization packages, including Plotly, Seaborn, or ggplot2
-• Knowledge of GEOINT tasking and collection processes and protocols
-• TS/SCI clearance with a polygraph
-• Master's degree
-
-Clearance:
-
-Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Top Secret clearance is required.
-
-Compensation
-
-At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen's benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
-
-Salary at Booz Allen is determined by various factors, including but not limited to location, the individual's particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $77,600.00 to $176,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen's total compensation package for employees. This posting will close within 90 days from the Posting Date.
-
-Identity Statement
-
-As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
-
-Candidate AI Usage Policy
-
-AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided.
-
-Work Model
-
-Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
-
-• Remote: If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
-• Hybrid: If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
-• Onsite: If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
-
-Commitment to Non-Discrimination
-
-All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law.",False,2 days ago,1797379200.0,2026-12-16T00:00:00.000Z,"Springfield, VA",Springfield,Virginia,US,38.7892801,-77.18720359999999,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DmZXRQt7UoG_WKHs0AAAAAA%3D%3D&vssid=jobs-detail-viewer,,77.6K–176K a year,77600.0,176000.0,YEAR,{},,,,mZXRQt7UoG_WKHs0AAAAAA==
-WnVsTXNqYU5JMzZtalhxVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVU54V1hKVWQwWTRaMDA0TTNGc1NWZExORUZZUjJGWll6Qm9kVzlxVjFWSlpIbGpNRVJEUXpVMGFuazNkRmRSWm5aM1JXOHdVMFUxWlZOdGJsOUJURkY0V1d4emIxaHBUbkZXZGsxYVdqVkxPUzFXZGpGT1prUkZOelZNYTNod2NtbHVZMDVUWlZRME9Xc3RiMk55UlZSWFdtbDJiRmN5UlhZM2IwVXhXbU5mYUdKb0xUY1NGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRlVubEhhMko1TWpkTk4yYzBjbGgzT0RKSlpYUXhSMDB3YzFSbjplYzBkYzdmMQ,"Enterprise - Data Scientist - AWS, Python, Splunk","Erias Ventures, LLC",https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStFyiVw6y8Air1MHbzGmwhALqdAl16tLoexkz7&s=0,,ZipRecruiter,Full-time,['FULLTIME'],"https://www.ziprecruiter.com/c/erias-ventures/Job/Enterprise-Data-Scientist-AWS,-Python,-Splunk/-in-Washington,DC?jid=439f72ee462004ff",False,"[{'apply_link': 'https://www.ziprecruiter.com/c/erias-ventures/Job/Enterprise-Data-Scientist-AWS,-Python,-Splunk/-in-Washington,DC?jid=439f72ee462004ff', 'is_direct': False, 'publisher': 'ZipRecruiter'}]","Erias Ventures was founded to serve its customers with an entrepreneurial mindset. We value creative problem-solving, open communication, and empowering our employees to make decisions and put forth new ideas.
+Guidehouse does not accept unsolicited resumes through or from search firms or staffing agencies. All unsolicited resumes will be considered the property of Guidehouse and Guidehouse will not be obligated to pay a placement fee.",False,8 days ago,1796947200.0,2026-12-11T00:00:00.000Z,"Arlington, VA",Arlington,Virginia,US,38.8827061,-77.0831211,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DiVwP6--wFquZTK7rAAAAAA%3D%3D&vssid=jobs-detail-viewer,,130K–216K a year,130000.0,216000.0,YEAR,{},,,,iVwP6--wFquZTK7rAAAAAA==
+WnVsTXNqYU5JMzZtalhxVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmhRVkdwMlNFbEdXSEpHYVdaaFFuQmxjM294V1U5a2JHWXhTMEZRU1ZoRWFrMVFWM0Z6YTB4dGRuRkxWWGRPTmt3eWIxTkdTM1J0TFd4bFYwNW5jMnBoWkhKbFVFUnhXbTB6TUdKMlRHVnVTemhVTVhVdFRHMVNTV1F3T0hsSVlYQkhNVlZrZVd4QlpYWlRZa2hQVW5kblNGb3hSbmQ2WmxKVVZEZFRVMjh5ZWpreWRFVVNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkRlRrdDBWVVJaYm1WZlJVdHpUazUzTVVWc1dIUnZMWFJUTVUxMzplYzBkYzdmMQ,"Enterprise - Data Scientist - AWS, Python, Splunk","Erias Ventures, LLC",https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStFyiVw6y8Air1MHbzGmwhALqdAl16tLoexkz7&s=0,,ZipRecruiter,Full-time,['FULLTIME'],"https://www.ziprecruiter.com/c/erias-ventures/Job/Enterprise-Data-Scientist-AWS,-Python,-Splunk/-in-Washington,DC?jid=439f72ee462004ff",False,"[{'apply_link': 'https://www.ziprecruiter.com/c/erias-ventures/Job/Enterprise-Data-Scientist-AWS,-Python,-Splunk/-in-Washington,DC?jid=439f72ee462004ff', 'is_direct': False, 'publisher': 'ZipRecruiter'}]","Erias Ventures was founded to serve its customers with an entrepreneurial mindset. We value creative problem-solving, open communication, and empowering our employees to make decisions and put forth new ideas.
 
 Our staff includes technical experts working across multiple disciplines, bringing diverse perspectives to every project. We are seeking engineers who wish to grow their careers and want to become part of a technically strong and growth-oriented company focused on bringing innovative solutions to the difficult mission problems facing our customers.
 
@@ -647,148 +612,136 @@ Please send referrals and inquiries to:
 
 jobs@eriasventures.com
 
-To learn more about our company, visit our webpage or LinkedIn.",False,5 days ago,1797120000.0,2026-12-13T00:00:00.000Z,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DZulMsjaNI36mjXqVAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,ZulMsjaNI36mjXqVAAAAAA==
-YTdXSWN5LWZXRHNHaXl2aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalZIYVdOQ1QxaFBYelZFUldGUU5GcHBRVVJhVld4RGMwUnBWMDlPT0VSR1ZVMHROVzlDVmxOMU5WRXhWRmcyUjNoT2FXWXpYMUZ4TFdWNFZVVnFaRWhWYTNZNE1IZEpjMXB3TjFOelVWQkllV2hXUkRWaFJXNUdUVEpJWTNOTE1HTnBhWGxEZWpoRmJuZENZbEJGV1dOSU5UWkRURVV3TmtkSmIwVkRWa1J6TFhsYVNXZ1NGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRmVUQlJTa3hIUmsxcGJtOVJlSFZJTlZoa2RHbEhPR3RqUWkxUjo0OTNjMWFkYQ,"Data Scientist, Python and Databricks",Peregrine Advisors,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLy4kGpTRLXEB6ZOnSPyBYN1ujflgcKsj4jy0z&s=0,,LinkedIn,Full-time,['FULLTIME'],https://www.linkedin.com/jobs/view/data-scientist-python-and-databricks-at-peregrine-advisors-4498856763,False,"[{'apply_link': 'https://www.linkedin.com/jobs/view/data-scientist-python-and-databricks-at-peregrine-advisors-4498856763', 'is_direct': False, 'publisher': 'LinkedIn'}]","Description
+To learn more about our company, visit our webpage or LinkedIn.",False,5 days ago,1797206400.0,2026-12-14T00:00:00.000Z,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DZulMsjaNI36mjXqVAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,ZulMsjaNI36mjXqVAAAAAA==
+ZWo5WDFWNUFVZlQ4TkR3SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGRWT0VkYVJHeE5ZV0ZYT0RGQmJreGxaems1T0hCYU5XdEpZVlZ3VkVOMFlubGhiRTVSWkMxeFdFeG5iVU50TTBJNWRUbEdaQzFyUW1rd1Fub3hWSGRCVWtkcFRVNXpMVE5GUkcxVU9ISmhRMHBwYVRkbGRuYzVTa2RzWjFOUmQxSkRTVXBZTlhSc2RqTkxVMnR3UTA1M05rdHpTVTB6WVVKdVZ6VXlNelJuYTJScGNtTVNGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkRmNVaDNWMFI2VkZoNVUyOXFZelJVWWs5elNsQkJkbGhUZHpKQjowMDgxN2UyYw,Senior Graph Data Scientist,Amida Technology Solutions,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNJxwjfvmlKnhSWs4hSsfe6Z-Y-SbfySM02qRK&s=0,,Indeed,Contractor,['CONTRACTOR'],https://www.indeed.com/viewjob?jk=ea62657778f13432,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=ea62657778f13432', 'is_direct': False, 'publisher': 'Indeed'}]","Amida Technology Solutions is a DC-based technology company focused on data interoperability, integrity, governance, and security. We create solutions that collect, reconcile, transform, and standardize data for business intelligence, advanced analytics, decision support, and user transactions. We specialize in taking data from inception to impact.
 
-About Peregrine
+Our team is composed of creative, forward-looking thinkers who are passionate about using cutting-edge technology to improve lives and generate a positive impact on our country. We offer an entrepreneurial, high-growth environment that values fresh ideas, candid conversations, and authentic teamwork.
 
-Peregrine Advisors is a rapidly growing AI and data innovation hub helping government solve hard problems and deliver better outcomes. We work across the full lifecycle—from strategy and governance through architecture, engineering, analytics, AI, visualization, and training—for clients including the SEC, PCAOB, DDOT, and DCAA.
+Amida iis seeking a Senior Graph Data Scientist. The successful candidate will work across our client engagements and internal research projects, helping the company develop graph algorithms and techniques to support advanced data management designs, including dimension-rich and time-series-based decision systems. This role will report to the Director of Solutions. The ideal candidate will be motivated by the opportunity to support public agencies, nonprofit organizations, and private companies in transforming their data into actionable insights. The candidate must be able to work a hybrid schedule in our DC office.
 
-Our clients describe our support as “absolutely excellent” and our people as “instrumental to organization’s success.” Winner of the United Nations COP27 Datathon, our work has earned all Exceptional CPARS ratings, SEC Chair’s Awards, the SEC Vision Award, and recognition from FDA leadership.
+What you will do:
 
-We are also built differently. Peregrine is the first and only social enterprise organized as a Benefit Corporation and SBA 8(a) company focused on AI and data for government. We believe business success should create client value, social value, and opportunity for our people.
+• Serve as the company's expert in all aspects of graph data modeling, including schema development, tradeoff data connectivity with retrieval/query performance
 
-As we enter our next stage of growth, we need dependable, motivated, and skilled people who have a combination of intellectual curiosity and intellectual courage. With new clients, larger programs, and expanding responsibilities, the people joining Peregrine now will have the opportunity to help shape the company we become.
+• Design, implement, and optimize graph algorithms and data structures for applications in decision support, classification
 
-People first. Ownership always.
+• Supervise, help create, and implement algorithms for encoding and embedding, clustering, outlier detection, community detection, and dimensionality reduction
 
-We solve problems through people, process, and technology, in that order. Technology matters, but people make transformation happen. That principle defines our culture. Trust and motivation are the foundational pillars of delivery on which our skills stand. We hire people we can trust, who care deeply about what they do, take ownership, learn quickly, help one another, and refuse to walk past a problem because it belongs to someone else.
+• Build distributed training pipelines that can handle large graphs (100 M+ graph elements)
 
-At Peregrine, you are not joining simply to fill a position. You are joining a team, taking ownership of a mission, and helping build a company. If that excites you, we should talk.
+• Design and write queries and stored procedures for data loading, migration from existing databases, and retrieval
 
-At Peregrine Advisors, you will build, evaluate, and put into production the machine learning and generative AI models a federal agency relies on. But we hire people, not seats. As the work evolves, you will learn new systems and tools, take on greater responsibility, and help develop the firm's capabilities, tools, and lines of business. We move our best to where the hardest problems are.
+• Interface with customers and internal resources to ensure alignment of expectations and objective progress towards the application of graphs in advanced analytical systems
 
-This is a full-time W-2 position with a salary of $110,000 to $140,000 per year. It is a remote position. The initial engagement requires United States citizenship; dual citizenship and green card holders are prohibited by the contract terms. It also requires the ability to satisfy the required suitability, security, and access requirements.
+• Author of white papers, technical documentation, and patents and present at conferences
 
-Your first project
+• Mentor and train data scientists on graph theory, graph analytics, and graph-based solution architectures
 
-Your First Project Will Likely Have You Taking Models And AI Agents From Experiment To Production On Azure Databricks, With The Evaluation Evidence To Show They Work. Depending On The Assignment, You May
+• Other duties as assigned
 
-• Develop and train machine learning models on Azure Databricks, tracking experiments, models, and versions in MLflow.
-• Build reusable features in the Databricks Feature Store, and serve models through Databricks Model Serving.
-• Build retrieval and agent applications with Agent Bricks and Databricks AI Search (formerly Vector Search), using Azure OpenAI models through Microsoft Foundry.
-• Evaluate model and agent quality with MLflow evaluation, including large language model (LLM) judges, labeled test sets, and human review.
-• Monitor models in production for drift and quality, and write the documentation a model review asks for.
+Required Education:
 
-You deliver models the agency can trust and explain. You measure quality before and after release, record what each model is for and where it fails, and leave the team pipelines it can retrain and rerun without you.
+• Master's degree in computer science, mathematics, or engineering with a strong focus on graph theory, algorithms, and data structures
 
-This is where you start, not the shape of your career here.
+Required Experience:
 
-Requirements
+• 5+ years of recent professional experience in graph Machine Learning
 
-• 4+ years of data science or machine learning engineering experience, including models deployed to production
-• Bachelor's degree
-• Python for data science and machine learning, including pandas, scikit-learn, and PySpark
-• Hands-on Azure Databricks work, including MLflow for experiment tracking and model management
-• Deploying and monitoring models in production, including model serving, versioning, and drift monitoring
-• Building LLM applications, including retrieval-augmented generation (RAG)
-• Evaluating model and LLM output against defined metrics, test sets, and human review
-• Structured Query Language (SQL) and Git-based version control
-• Delivery experience in a federal government environment, working to its security, access, and review processes
-• Proficiency in writing, PowerPoint, and Excel
-• United States citizenship; dual citizenship and green card holders are prohibited by the contract terms
-• The ability to satisfy the required suitability, security, and access requirements
+• 3+ years of recent professional experience in the development and implementation of graph algorithms and data structures, including heterogeneous graphs for new applications
 
-Preferred
+• 3+ years leading research initiatives
 
-• Experience on a federal system accredited at Impact Level 5 (IL-5) or higher
-• Experience supporting the Department of War (DoW), also known as the Department of Defense (DoD), or an active or former federal security clearance
-• Agent Bricks, Databricks AI Search (formerly Vector Search), or MLflow 3 evaluation for generative AI
-• Experience with a second managed machine-learning platform, such as Azure Machine Learning, Amazon SageMaker, or Google Vertex AI
-• Azure OpenAI or other models in Microsoft Foundry
-• Databricks certification, or a Microsoft Azure AI or data science certification
-• Model risk management or model validation experience, including the documentation a model review asks for
-• Familiarity with artificial intelligence (AI)-assisted developer tooling
+Required Skills:
 
-Who You Are
+• Proficient with data modeling, schema design, database optimization, performance monitoring
 
-You care whether a model works, not only whether it trains. You define what good looks like before you build, test against it, and say so when a model is not ready. You experiment, fail, learn, and repeat quickly. You would rather own an outcome than be handed a task.
+• Proficient in software development using 4GLs
 
-What You Bring
+• Familiarity with graph libraries and frameworks, and machine learning libraries (e.g., PyTorch Geometric, DGL, GDS)
 
-• Hands-on machine learning on Azure Databricks, including MLflow, feature engineering, and model serving.
-• Working experience building LLM applications, including retrieval and evaluation.
-• The evaluation discipline that production models demand, including test sets, metrics, and monitoring.
+• Proficient in at least one Apache Spark based cloud service (e.g., Azure Databricks)
 
-You adapt your development workflow as AI tools evolve, using them to help implement, test, and improve the components you own. You give the tools clear context, review and test their output, and remain accountable for the code you deliver.
+• Commitment to and engagement in building strong and trustful relationships with teammates, business partners, and customers
 
-When we talk
+• Intellectually curious and passionate about exploring new frontiers in graph theory with an emphasis on real-world applications
 
-Be prepared to discuss a difficult problem you worked through, the decisions you made, what happened, and what you learned.
+• Desire and ability to stay current with both academic and industry literature
 
-Benefits
+• Must be a U.S. Citizen or Green Card holder due to customer requirements
 
-Medical, dental, and vision with the employee premium fully paid and half of dependent premiums; employer-paid life, accidental death, and short-term and long-term disability insurance; a 401(k) with an employer match of up to 4% of salary; unlimited paid time off; and sponsored professional certifications and continuing education.
+Preferred:
 
-What We Offer
+• Experience with Neo4j, Cosmos DB, ArangoDB
 
-You will work alongside developers, engineers, data scientists, architects, and strategists, on work ranging from strategy to implementation. We support your development across assignments and clients through extensive onboarding, sponsored professional certifications such as the Data Management Capability Assessment Model (DCAM) and Amazon Web Services (AWS) technical certifications, and rotation across functions to expand your skills and perspective. The mission is real, the problems are hard, and you own what you ship.
+• Experience with cloud services and their database management system
 
-What We Commit To
+• Ph.D. in Computer Science, Mathematics, or Engineering with a strong focus on graph theory, algorithms, and data structures
 
-As a Benefit Corporation, our commitment runs three ways: real, measurable value for our clients; government that works better for the public; and a team that makes everyone in it better.
+Success at Amida
 
-We hire people who want to help build the firm, not just work at it. If that is you, apply.
+Communication is the key to success at Amida. Our people are known for their can-do attitude and their ability to work effectively with both internal and client teams. We pride ourselves on having a collegial, multidisciplinary team with diverse backgrounds and experience. Our best team members pay intense attention to detail in all aspects of their work, have great initiative, are opinionated about the best ways of doing things, and align quickly to decisions. A sense of humor is an asset at Amida.
 
-Peregrine Advisors is an equal opportunity employer.
+Full-time, regular employees at Amida enjoy a robust benefits package that includes a generous 401(k) match with immediate vesting, 4 weeks of PTO, paid parental leave, medical insurance, dental insurance, vision insurance, life/AD&D insurance, and short-term disability. We also offer tuition/training assistance and team building opportunities to encourage professional growth and collaboration.
 
-Peregrine exclusively works with OPEN Data Jobs to recruit our team. Register with OPEN Data Jobs to be considered for this and future openings.",True,10 days ago,1796688000.0,2026-12-08T00:00:00.000Z,Anywhere,,,,,,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3Da7WIcy-fWDsGiyviAAAAAA%3D%3D&vssid=jobs-detail-viewer,,,,,,{},,,,a7WIcy-fWDsGiyviAAAAAA==
-OUt4ZXB1b29OMnlVU2t0eUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVW81Ukdkb1dFRmlVR0pNVjJOR1JYbGhhVlJXZDJOMFkwTldRMng2ZDJGblJWcFZlRWt3Vlc1NVdVVjZVelJ1WlhRMmFucGtSbTFmYVd4dlJWTkRUMVk1YW5nNE1tZEhXbnBNTWpobll6bGhWVzVsYmtkUVZHc3hSaTFDZG1ZeWEzZGZjR1J3UTFwQmRsTTRUR1V4V0dsclVVWnlaRGRsVFY5Vk5ucE9aM1JEVEVkdWNGZ1NGelZwUVd4aFgweFdUaTFZUkRCUVJWQTJkV2swYlZGakdpSkJTRTR3UlRkRlVsTjRWMUo1TldzNVJUSmxWSGRSUzJWWFJHNVJXa2RUT0hSbjowZGFiMDk0NQ,"Data Scientist II, Demand Enablement, Product Analytics and Operations, Ads Technology",Amazon Advertising LLC,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0,,Indeed,Full-time,['FULLTIME'],https://www.indeed.com/viewjob?jk=5035eda773112eeb,False,"[{'apply_link': 'https://www.indeed.com/viewjob?jk=5035eda773112eeb', 'is_direct': False, 'publisher': 'Indeed'}]","DESCRIPTION
+All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law.",False,11 days ago,1796688000.0,2026-12-08T00:00:00.000Z,"Washington, DC",Washington,District of Columbia,US,38.9072873,-77.0369274,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3Dej9X1V5AUfT8NDwJAAAAAA%3D%3D&vssid=jobs-detail-viewer,,150K–175K a year,150000.0,175000.0,YEAR,{},,,,ej9X1V5AUfT8NDwJAAAAAA==
+bVpYUlF0N1VvR19XS0hzMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkZvWTFKaWNrWm9Yek5ZZUZoTWNHUXdlR3N5VmxCUVNrZHdMWEpoUlV0c1JVc3dVMjFPVTJSaFYydFJRVkpyWnpWeFFtUnJSelppWWxCcVFqZGpWRUl5VlVSbVZFZHVOVEpzY1doYWRtSkVjbWt5UkRCVFNWOVFiazFpVGtGWldISldTRUpRT1RCTFdXOUhZMk5wZFRCVWIxVlBRaTEzVUZwS1RtOXlaWEJNY210VldqY1NGMWd5YzIxaE5uVmhRelpJWlRWUFZWQTVZa2REWjBGVkdpSkJTRTR3UlRkR1ZHcFhZV1ZhWmt4RGRVbFRla1ZLVkcxZk0ydzVUVEp1VG5wbjoxYTUyMzAwZQ,"Data Scientist, Mid Jobs",Booz Allen Hamilton,"https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://clearancejobs.com&size=128",,Security Clearance Jobs,Full-time,['FULLTIME'],https://www.clearancejobs.com/jobs/9388003/data-scientist-mid?source=job_search,False,"[{'apply_link': 'https://www.clearancejobs.com/jobs/9388003/data-scientist-mid?source=job_search', 'is_direct': False, 'publisher': 'Security Clearance Jobs'}]","Job Number: R0255362
 
-Amazon DSP is Amazon's demand-side platform, enabling advertisers to programmatically reach audiences across Amazon properties and the open web. The Demand Enablement team sits at the center of advertiser success — building the analytics, insights, and delivery intelligence that help advertisers grow their investment and outcomes on the platform. We're looking for a Data Scientist to drive advertiser growth through deep analytical work. In this role, you'll partner with product, engineering, and business teams to understand what drives advertiser adoption, retention, and spend expansion. You'll turn large-scale delivery and performance data into actionable insights, build measurement frameworks that quantify the impact of product features, and identify the levers that unlock incremental advertiser value.
+Data Scientist, Mid
 
-Key job responsibilities
+The Opportunity:
 
-• Conduct deep data analysis to derive insights for the business, identify gaps, and uncover new opportunities.
+As a data scientist, you're excited at the prospect of unlocking the secrets held by a data set, and you're fascinated by the possibilities presented by IoT, machine learning, and artificial intelligence. In an increasingly connected world, massive amounts of structured and unstructured data open new opportunities. As a data scientist at Booz Allen, you can help turn these complex data sets into useful information to solve global challenges. Across private and public sectors-from fraud detection to cancer research to national intelligence-we need you to help find the answers in the data.
 
-• Develop scalable and effective machine learning models and optimization strategies to solve business problems.
+On our team, you'll use your leadership skills and data science expertise to create real-world impact. You'll work closely with clients to understand their questions and needs, and then dig into their data-rich environments to find the pieces of their information puzzle. You'll guide teammates and lead the development of algorithms and systems. You'll use the right combination of tools and frameworks to turn sets of disparate data points into objective answers to advise your clients as they make informed decisions. Ultimately, you'll provide a deep understanding of the data, what it all means, and how it can be used.
 
-• Run regular A/B experiments, gather data, and perform statistical analysis to optimize advertiser experiences.
+Work with us as we use data science for good.
 
-• Collaborate closely with software engineers to deliver end-to-end solutions into production.
+Join us. The world can't wait.
 
-• Enhance the scalability, efficiency, and automation of large-scale data analytics, model training, deployment, and serving.
+You Have:
 
-• Research and implement new machine learning models and techniques to improve advertising performance.
-
-About the team
-
-The Demand Enablement, Product Analytics and Operations team builds the diagnostic and intelligence layer for Amazon DSP, the demand-side platform powering Amazon's programmatic advertising business. We own the systems that detect, diagnose, and surface delivery issues across campaigns, giving internal teams and advertisers the visibility to act before problems impact spend. Our product portfolio spans automated troubleshooting platforms, advertiser-facing delivery insights, and AI-powered root cause analysis using multi-agent architectures on foundation models. We are a small, high-ownership team that ships production systems end-to-end, from data pipelines processing billions of bid events to LLM-based agents that reason over complex advertising systems. If you want to work at the intersection of applied science, distributed systems observability, and real business impact measured in advertiser dollars recovered, this is the team.
-
-BASIC QUALIFICATIONS
-
-• 3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience
-
-• 2+ years of data scientist experience
-
-• 3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience
-
+• 2+ years of experience with data exploration, data cleaning, data analysis, data visualization, or data mining
+• 2+ years of experience with statistical and general-purpose programming languages for data analysis
+• 2+ years of experience analyzing structured and unstructured data sources
+• Experience developing predictive data models, quantitative analyses and visualization of targeted data sources
+• Experience with machine learning models, including Statistical Regression, Nearest Neighbors, NLP, Random Forest, or XGBoost
+• Top Secret clearance
 • Bachelor's degree
 
-• Experience applying theoretical models in an applied environment
+Nice If You Have:
 
-PREFERRED QUALIFICATIONS
+• Experience in the development of algorithms leveraging Python or SQL/NoSQL
+• Experience with visualization packages, including Plotly, Seaborn, or ggplot2
+• Knowledge of GEOINT tasking and collection processes and protocols
+• TS/SCI clearance with a polygraph
+• Master's degree
 
-• Experience in Python, Perl, or another scripting language
+Clearance:
 
-• Experience in a ML or data scientist role with a large technology company
+Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Top Secret clearance is required.
 
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+Compensation
 
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen's benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
 
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual's particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $77,600.00 to $176,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen's total compensation package for employees. This posting will close within 90 days from the Posting Date.
 
-USA, VA, Arlington - 136,000.00 - 184,000.00 USD annually
+Identity Statement
 
-USA, WA, SEATTLE - 136,000.00 - 184,000.00 USD annually",False,28 days ago,1795132800.0,2026-11-20T00:00:00.000Z,"Arlington, VA",Arlington,Virginia,US,38.8827061,-77.0831211,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3D9KxepuooN2yUSktyAAAAAA%3D%3D&vssid=jobs-detail-viewer,,136K–184K a year,136000.0,184000.0,YEAR,{},,,,9KxepuooN2yUSktyAAAAAA==
+As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+Candidate AI Usage Policy
+
+AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided.
+
+Work Model
+
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+
+• Remote: If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid: If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite: If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+Commitment to Non-Discrimination
+
+All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law.",False,3 days ago,1797379200.0,2026-12-16T00:00:00.000Z,"Springfield, VA",Springfield,Virginia,US,38.7892801,-77.18720359999999,,,https://www.google.com/search?q=jobs&gl=us&hl=en&udm=8#vhid=vt%3D20/docid%3DmZXRQt7UoG_WKHs0AAAAAA%3D%3D&vssid=jobs-detail-viewer,,77.6K–176K a year,77600.0,176000.0,YEAR,{},,,,mZXRQt7UoG_WKHs0AAAAAA==
